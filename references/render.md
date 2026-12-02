@@ -6,27 +6,10 @@
 
 | 工坊 | 额外字段 |
 | --- | --- |
-| `preview` | `cv`、`profession`、`faction`、`trait`、`mania`、`dossier`、`danger`（狂、危、普）、`shackleTitle`、`shackleDesc`。 `skills` 包含 `name`、`tag`、`desc`。 `attackRange` 用等宽字符串数组描述普攻格，`.` 为未覆盖，`#` 为覆盖，`@` 为站位，例如 `["....",".@##","...."]` |
+| `preview` | `cv`、`profession`、`faction`、`trait`、`mania`、`dossier`、`danger`（狂、危、普）、`shackleTitle`、`shackleDesc`。 `skills` 包含 `name`、`tag`、`desc`。 `attackRange` 用等宽字符串数组描述普攻格，`.` 为未覆盖，`#` 为覆盖，`@` 为站位 |
 | `profile` | `height`，`entries` 包含 `title`、`body`。可以加长 `pageHeight` |
 | `reconstruction` | `titleCn`、`titleEn` 可选，提供自定义标题时启用可编辑底板。 `stages` 按阶段排列，每阶段包含 `skills`，技能有 `name`、`desc`、可选 `cost`。最多四个阶段 |
 | `archive` | `gender`、`birthplace`、`birthday`、`height`、`camp`、`ability`、`event`，`entries` 包含 `title`、`body`、可选 `redacted`。可以单设条目颜色 `entryAccent`，或加长 `pageHeight` |
-
-例如，制作一张角色档案前瞻图。
-
-```json
-{
-  "workshop": "archive",
-  "name": "回声",
-  "nameEn": "ECHO",
-  "code": "OC-017",
-  "accent": "#5b9ac6",
-  "ability": "回收旧城区残留的声音",
-  "entries": [
-    {"title": "调查记录", "body": "她只在雨夜出门，在街角收集消失的声音。"},
-    {"title": "交接记录", "redacted": true}
-  ]
-}
-```
 
 `redacted` 仅绘制遮挡效果。脚本会清空该条目正文后再写入工程。整张图都应按预期受众检查。
 
