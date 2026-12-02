@@ -4,7 +4,7 @@
 
 ## 安装
 
-下载本仓库，把 [`mbcc-fan-workshop`](.) 整个目录放进宿主的技能目录，目录名保留 `mbcc-fan-workshop`。入口是 [SKILL.md](SKILL.md)，`scripts/` 和 `references/` 请一并保留。宿主支持指定 GitHub 仓库安装时，可直接选择本仓库根目录。更新时拉取或替换整个目录。
+下载本仓库，把仓库根目录放进宿主的技能目录，目录名改为 `mbcc-fan-workshop`。入口是 [SKILL.md](SKILL.md)，`scripts/` 和 `references/` 请一并保留。宿主支持指定 GitHub 仓库安装时，可直接选择本仓库根目录。更新时拉取或替换整个目录。
 
 查排期和机制需要联网，读截图需要图像输入，填写计算站配置需要可交互的浏览器。PNG 渲染需要 Python 3.10+、Pillow 与 Playwright Chromium，或宿主提供可上传和下载的浏览器。依赖和调用参数见[工坊用法](references/render.md)。
 
