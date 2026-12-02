@@ -8,7 +8,7 @@
 | 站点支持的游戏数值计算 | [无期迷途计算网站](https://ptn-calculator.com/) | 「对竹思鹤」，为首页标示的作者。打开对应计算模块，记录输入、假设和结果。 |
 | 玩家要求的账号估值 | [估号工具 · 无期迷途](https://mingmingbuku-site.cn/wqmt/tools/account-value/) | 「冥冥不哭个人小站」，署名来自[站点首页](https://mingmingbuku-site.cn/)，工具页暂无单独的开发者署名。若工具页新增署名，以该页为准。 |
 | 海报制作 | [无期迷途玩家二创平台](https://mbcc-platform.pages.dev/) | 「今朝残阳」，写出实际使用的工坊。 |
-| 卡池、活动与版本公告 | [无期迷途国服官网](https://wqmt.aisnogames.com/)、[国际服官网](https://ptn.aisnogames.com/)及对应区服官方账号 | 「无期迷途官方 / AISNO Games」，链接实际公告并标区服、公告日期和生效时间。 |
+| 卡池、活动与版本公告 | [国服官网公告](https://wqmt.aisnogames.com/news)、[国服 TapTap 官方帖](https://www.taptap.cn/app/198294/topic?type=official)、[国际服官网](https://ptn.aisnogames.com/)及对应区服官方账号 | 按公告实际发布者署名，链接原文并标区服、公告日期和生效时间。 |
 | 排期整理、实测和预测 | 小红书、B 站等公开帖子 | 帖子作者、原帖、发表日期。核对原帖引用的公告或实测材料。 |
 
 估值只使用用户同意交给该站点的非敏感汇总配置。先在本地从截图提取必要的角色、枷锁、皮肤等字段，尽量使用手动输入界面。保持登录凭据、验证码、会话、订单、真实身份和原始截图在本地。将估值标注为该站点当时的参考结果，注明估值区间和主要输入。
